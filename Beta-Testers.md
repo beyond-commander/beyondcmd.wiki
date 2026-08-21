@@ -13,7 +13,10 @@ Please register as a beta tester for this topic, or send your registration to th
 **Important**! 
 
 * _Subject: BC Beta Test_
-* _Content: distro and version_
+* _Content:_ 
+1. - distro and version
+2. - desktop environment
+
 
 You will receive a free download link.
 
