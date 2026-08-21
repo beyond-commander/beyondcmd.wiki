@@ -11,6 +11,10 @@ Since you have taken the time to test the program, you can also write down your 
 Please register as a beta tester for this topic, or send your registration to the following  email [here](mailto:carins4us@gmail.com?subject=BC%20Beta%20Test)   
 
 **Important**! 
-_Subject: BC Beta Test_
 
-Participants in the testing will receive a 50% discount on the licensed price of the final version.
+* _Subject: BC Beta Test_
+* _Content: distro and version_
+
+You will receive a free download link.
+
+Participants in the testing will receive free of the final version.
