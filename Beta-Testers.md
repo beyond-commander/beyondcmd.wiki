@@ -8,7 +8,7 @@ Since you have taken the time to test the program, you can also write down your 
 
 # Sign Up for Beta Testing
 
-Please register as a beta tester for this topic, or send your registration to the following  email [here](mailto:carins4us@gmail.com?subject=BC%20Beta%20Test)   
+Please register as a beta tester for this topic, or send your registration to the following  email [here](mailto:beyondcmd2026@gmail.com?subject=BC%20Beta%20Test)   
 
 **Important**! 
 
